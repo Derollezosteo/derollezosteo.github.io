@@ -56,7 +56,9 @@ dd{margin:0;color:var(--muted)}
 footer{border-top:1px solid var(--border);padding:26px 0 34px;color:var(--muted);font-size:.88rem}
 footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
 @media (max-width:520px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}
-</style>
+.hero-flex{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.hero-photo{width:200px;height:200px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.hero-text{flex:1;min-width:260px}</style>
 </head>
 <body>
 <header>
@@ -72,6 +74,9 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
 
 <main class="wrap">
   <div class="hero">
+     <div class="hero-flex">
+    <img class="hero-photo" src="photo.jpg" alt="[Ton nom], ostéopathe à Steenwerck">
+    <div class="hero-text">
     <h1>Ostéopathe à Steenwerck</h1>
     <p class="lead">Je vous reçois au cabinet, près de chez vous, pour vos douleurs et gênes du quotidien. Patients de Steenwerck, Bailleul, Nieppe, Armentières, Estaires et des communes voisines.</p>
     <div class="btns">
@@ -79,6 +84,7 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
       <a class="btn ghost" href="tel:+33786015797">Appeler le cabinet</a>
     </div>
   </div>
+       </div>
 
   <section id="consultations">
     <h2>Consultations</h2>
