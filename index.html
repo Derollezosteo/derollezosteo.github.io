@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ostéopathe à Steenwerck – Cabinet [Nom Prénom]</title>
+<meta name="claude:search" content="Site vitrine d’un cabinet d’ostéopathie à Steenwerck (Nord). On y trouve les consultations proposées (adultes, sportifs, femmes enceintes, nourrissons), les infos pratiques, les tarifs, un bouton de prise de rendez-vous et les mentions légales. Design sobre, vert et crème, une seule page. Ressemble à un site de cabinet de santé local.">
+<meta name="description" content="Ostéopathe à Steenwerck : consultations adultes, sportifs, femmes enceintes, nourrissons et enfants. Prise de rendez-vous en ligne.">
+<style>
+:root{
+  --bg:#f7f5ef; --surface:#ffffff; --text:#1f2a24; --muted:#55645b;
+  --accent:#2f6b4f; --accent-text:#ffffff; --border:#dfe5dd;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#141a16; --surface:#1d2520; --text:#eaf0ec; --muted:#a6b3ab;
+    --accent:#6fc196; --accent-text:#0f1a14; --border:#2d3a32; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141a16; --surface:#1d2520; --text:#eaf0ec; --muted:#a6b3ab;
+  --accent:#6fc196; --accent-text:#0f1a14; --border:#2d3a32; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding:18px 0;border-bottom:1px solid var(--border)}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:1.05rem}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--accent)}
+.hero{padding:48px 0 36px}
+h1{font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;margin:0 0 14px}
+h2{font-size:1.5rem;margin:0 0 14px}
+.lead{color:var(--muted);font-size:1.1rem;margin:0 0 24px;max-width:60ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:600;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-text)}
+.btn.ghost{color:var(--accent)}
+section{padding:34px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem;color:var(--accent)}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.note{color:var(--muted);font-size:.92rem;margin-top:16px}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:10px 20px}
+dt{font-weight:600}
+dd{margin:0;color:var(--muted)}
+.ph{background:rgba(220,170,40,.22);border-radius:4px;padding:0 4px}
+footer{border-top:1px solid var(--border);padding:26px 0 34px;color:var(--muted);font-size:.88rem}
+footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
+@media (max-width:520px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">Cabinet d’ostéopathie <span class="ph">[Nom Prénom]</span></div>
+    <nav>
+      <a href="#consultations">Consultations</a>
+      <a href="#infos">Infos pratiques</a>
+      <a href="#contact">Rendez-vous</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Ostéopathe à Steenwerck</h1>
+    <p class="lead">Je vous reçois au cabinet, près de chez vous, pour vos douleurs et gênes du quotidien. Patients de Steenwerck, Bailleul, Nieppe, Armentières, Estaires et des communes voisines.</p>
+    <div class="btns">
+      <a class="btn primary" href="#contact">Prendre rendez-vous</a>
+      <a class="btn ghost" href="tel:+33000000000">Appeler le cabinet</a>
+    </div>
+  </div>
+
+  <section id="consultations">
+    <h2>Consultations</h2>
+    <div class="grid">
+      <div class="card"><h3>Adultes</h3><p>Douleurs du dos, de la nuque, des épaules, des articulations, tensions liées au travail ou à la posture.</p></div>
+      <div class="card"><h3>Sportifs</h3><p>Prise en charge des gênes liées à l’activité, conseils pour la reprise et la prévention.</p></div>
+      <div class="card"><h3>Femmes enceintes</h3><p>Accompagnement des inconfort de la grossesse et du post-partum, avec des gestes adaptés.</p></div>
+      <div class="card"><h3>Nourrissons et enfants</h3><p>Consultation douce, adaptée à l’âge, à la demande des parents.</p></div>
+    </div>
+    <p class="note">L’ostéopathie ne remplace pas un avis médical. En cas de symptômes inquiétants, consultez votre médecin.</p>
+  </section>
+
+  <section id="infos">
+    <h2>Infos pratiques</h2>
+    <dl>
+      <dt>Adresse</dt><dd><span class="ph">[Adresse du cabinet]</span>, 59181 Steenwerck</dd>
+      <dt>Horaires</dt><dd><span class="ph">[Jours et horaires d’ouverture]</span></dd>
+      <dt>Tarif</dt><dd><span class="ph">[XX €]</span> la séance (paiement par <span class="ph">[chèque, espèces, CB]</span>)</dd>
+      <dt>Durée</dt><dd>Environ <span class="ph">[45 minutes]</span> pour la première séance</dd>
+      <dt>Accès</dt><dd><span class="ph">[Parking, accessibilité PMR]</span></dd>
+      <dt>Première visite</dt><dd>Venez avec vos éventuels examens récents (radios, comptes rendus) et votre carnet de santé pour les enfants.</dd>
+    </dl>
+  </section>
+
+  <section id="contact">
+    <h2>Prendre rendez-vous</h2>
+    <p class="lead">Réservez en ligne à toute heure, ou appelez le cabinet.</p>
+    <div class="btns">
+      <a class="btn primary" href="[LIEN DOCTOLIB]">Réserver sur Doctolib</a>
+      <a class="btn ghost" href="tel:+33000000000">Tél. <span class="ph">[06 00 00 00 00]</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Mentions légales</h2>
+    <p><span class="ph">[Nom Prénom]</span>, ostéopathe D.O., exerçant à titre libéral. Adresse : <span class="ph">[Adresse]</span>, 59181 Steenwerck. SIRET : <span class="ph">[N° SIRET]</span>. Numéro d’enregistrement ARS : <span class="ph">[N°]</span>. Contact : <span class="ph">[e-mail]</span>.</p>
+    <p>Hébergeur du site : <span class="ph">[Google Sites / autre]</span>. Les informations recueillies lors de la prise de rendez-vous sont gérées par Doctolib ; vous pouvez exercer vos droits d’accès et de suppression en contactant le cabinet.</p>
+    <p>© 2026 Cabinet d’ostéopathie <span class="ph">[Nom Prénom]</span></p>
+  </div>
+</footer>
+</body>
+</html>
