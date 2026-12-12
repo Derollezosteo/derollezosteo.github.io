@@ -57,6 +57,13 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
 .hero-flex{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
 .hero-photo{width:200px;height:200px;border-radius:50%;object-fit:cover;flex-shrink:0}
 .hero-text{flex:1;min-width:260px}
+.timeline{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:12px}
+.timeline li{display:grid;grid-template-columns:110px 1fr;gap:6px 18px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.timeline .year{font-weight:700;color:var(--accent)}
+.timeline .what{font-weight:600}
+.timeline .where{color:var(--muted);font-size:.95rem}
+h3.sub{font-size:1.05rem;margin:0 0 10px}
+@media (max-width:520px){.timeline li{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {
@@ -86,6 +93,7 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
     <div class="brand">Cabinet d’ostéopathie Derollez Hugo</div>
     <nav>
       <a href="#consultations">Consultations</a>
+      <a href="#formation">Formation</a>
       <a href="#infos">Infos pratiques</a>
       <a href="#contact">Rendez-vous</a>
     </nav>
@@ -118,6 +126,24 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
     <p class="note">L’ostéopathie ne remplace pas un avis médical. En cas de symptômes inquiétants, consultez votre médecin.</p>
   </section>
 
+  <section id="formation">
+    <h2>Formation</h2>
+    <h3 class="sub">Formation initiale</h3>
+    <ul class="timeline">
+      <li>
+        <div class="year">2025</div>
+        <div><div class="what">Diplôme d’ostéopathe D.O.</div><div class="where">INSO Lille</div></div>
+      </li>
+    </ul>
+    <h3 class="sub">Formations continues</h3>
+    <ul class="timeline">
+      <li>
+        <div class="year">2026</div>
+        <div><div class="what">Urgences ostéopathiques : les douleurs aiguës du rachis</div><div class="where">Formation animée par Thierry Colot</div></div>
+      </li>
+    </ul>
+  </section>
+
   <section id="infos">
     <h2>Infos pratiques</h2>
     <dl>
@@ -136,7 +162,7 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
     <div class="btns">
       <a class="btn primary" href="https://www.doctolib.fr/osteopathe/steenwerck/hugo-derollez">Réserver sur Doctolib</a>
       <a class="btn ghost" href="tel:+33786015797">Tél. 07 86 01 57 97</a>
-       <a class="btn ghost" href="https://g.page/r/CUJc8Gc5PMHvEBM/review" target="_blank" rel="noopener">★ Laisser un avis</a>
+      <a class="btn ghost" href="https://g.page/r/CUJc8Gc5PMHvEBM/review" target="_blank" rel="noopener">★ Laisser un avis</a>
     </div>
   </section>
 </main>
@@ -145,7 +171,7 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
   <div class="wrap">
     <h2>Mentions légales</h2>
     <p>Derollez Hugo, ostéopathe D.O., exerçant à titre libéral. Adresse : 21 Longue Ruelle, 59181 Steenwerck. SIRET : 98907287100019. Numéro RPPS : 10111101530. Contact : derollez.osteo@outlook.fr.</p>
-        <p>Hébergeur du site : GitHub. Les informations recueillies lors de la prise de rendez-vous sont gérées par Doctolib ; vous pouvez exercer vos droits d’accès et de suppression en contactant le cabinet.</p>
+    <p>Hébergeur du site : GitHub. Les informations recueillies lors de la prise de rendez-vous sont gérées par Doctolib ; vous pouvez exercer vos droits d’accès et de suppression en contactant le cabinet.</p>
     <p>© 2026 Cabinet d’ostéopathie Derollez Hugo</p>
   </div>
 </footer>
