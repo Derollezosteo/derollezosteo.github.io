@@ -3,13 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ostéopathe à Steenwerck – Cabinet Derollez Hugo </title>
-<meta name="claude:search" content="Site vitrine d’un cabinet d’ostéopathie à Steenwerck (Nord). On y trouve les consultations proposées (adultes, sportifs, femmes enceintes, nourrissons), les infos pratiques, les tarifs, un bouton de prise de rendez-vous et les mentions légales. Design sobre, vert et crème, une seule page. Ressemble à un site de cabinet de santé local.">
+<title>Ostéopathe à Steenwerck – Cabinet Derollez Hugo</title>
 <meta name="description" content="Ostéopathe à Steenwerck : consultations adultes, sportifs, femmes enceintes, nourrissons et enfants. Prise de rendez-vous en ligne.">
-header .wrap{max-width:none;padding-left:clamp(20px,4vw,40px);padding-right:clamp(20px,4vw,40px)}
-main.wrap{max-width:1000px;margin:0 auto;padding-left:clamp(20px,4vw,40px);padding-right:clamp(20px,4vw,40px)}
-footer .wrap{padding-left:clamp(20px,4vw,40px);padding-right:clamp(20px,4vw,40px)}
-  <style>
+<style>
 :root{
   --bg:#f7f5ef; --surface:#ffffff; --text:#1f2a24; --muted:#55645b;
   --accent:#2f6b4f; --accent-text:#ffffff; --border:#dfe5dd;
@@ -31,9 +27,9 @@ footer .wrap{padding-left:clamp(20px,4vw,40px);padding-right:clamp(20px,4vw,40px
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
 header{padding:18px 0;border-bottom:1px solid var(--border)}
-header .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+header .wrap{max-width:none;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
 .brand{font-weight:700;font-size:1.05rem}
 nav{display:flex;gap:18px;flex-wrap:wrap}
 nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
@@ -55,18 +51,18 @@ section{padding:34px 0}
 dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:10px 20px}
 dt{font-weight:600}
 dd{margin:0;color:var(--muted)}
-.ph;border-radius:4px;padding:0 4px}
 footer{border-top:1px solid var(--border);padding:26px 0 34px;color:var(--muted);font-size:.88rem}
 footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
 @media (max-width:520px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}
 .hero-flex{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
 .hero-photo{width:200px;height:200px;border-radius:50%;object-fit:cover;flex-shrink:0}
-.hero-text{flex:1;min-width:260px}</style>
+.hero-text{flex:1;min-width:260px}
+</style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <div class="brand">Cabinet d’ostéopathie <span class="ph">Derollez Hugo</span></div>
+    <div class="brand">Cabinet d’ostéopathie Derollez Hugo</div>
     <nav>
       <a href="#consultations">Consultations</a>
       <a href="#infos">Infos pratiques</a>
@@ -74,25 +70,28 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
     </nav>
   </div>
 </header>
-<div class="hero">
-  <div class="hero-flex">
-    <img class="hero-photo" src="photo.jpg" alt="Hugo Derollez, ostéopathe à Steenwerck">
-    <div class="hero-text">
-      <h1>Ostéopathe à Steenwerck</h1>
-      <p class="lead">Je vous reçois au cabinet, près de chez vous, pour vos douleurs et gênes du quotidien. Patients de Steenwerck, Bailleul, Nieppe, Armentières, Estaires et des communes voisines.</p>
-      <div class="btns">
-        <a class="btn primary" href="#contact">Prendre rendez-vous</a>
-        <a class="btn ghost" href="tel:+33786015797">Appeler le cabinet</a>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="hero-flex">
+      <img class="hero-photo" src="photo.jpg" alt="Hugo Derollez, ostéopathe à Steenwerck">
+      <div class="hero-text">
+        <h1>Ostéopathe à Steenwerck</h1>
+        <p class="lead">Je vous reçois au cabinet, près de chez vous, pour vos douleurs et gênes du quotidien. Patients de Steenwerck, Bailleul, Nieppe, Armentières, Estaires et des communes voisines.</p>
+        <div class="btns">
+          <a class="btn primary" href="#contact">Prendre rendez-vous</a>
+          <a class="btn ghost" href="tel:+33786015797">Appeler le cabinet</a>
+        </div>
       </div>
     </div>
   </div>
-</div>
+
   <section id="consultations">
     <h2>Consultations</h2>
     <div class="grid">
       <div class="card"><h3>Adultes</h3><p>Douleurs du dos, de la nuque, des épaules, des articulations, tensions liées au travail ou à la posture.</p></div>
       <div class="card"><h3>Sportifs</h3><p>Prise en charge des gênes liées à l’activité, conseils pour la reprise et la prévention.</p></div>
-      <div class="card"><h3>Femmes enceintes</h3><p>Accompagnement des inconfort de la grossesse et du post-partum, avec des gestes adaptés.</p></div>
+      <div class="card"><h3>Femmes enceintes</h3><p>Accompagnement des inconforts de la grossesse et du post-partum, avec des gestes adaptés.</p></div>
       <div class="card"><h3>Nourrissons et enfants</h3><p>Consultation douce, adaptée à l’âge, à la demande des parents.</p></div>
     </div>
     <p class="note">L’ostéopathie ne remplace pas un avis médical. En cas de symptômes inquiétants, consultez votre médecin.</p>
@@ -101,11 +100,11 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
   <section id="infos">
     <h2>Infos pratiques</h2>
     <dl>
-      <dt>Adresse</dt><dd><span class="ph">21 Longue Ruelle</span>, 59181 Steenwerck</dd>
-     <dt>Horaires</dt><dd><div>Lundi au Vendredi de 9h à 20h</div><div>Samedi de 9h à 18h30</div></dd>
-      <dt>Tarif</dt><dd><span class="ph">60 €</span> la séance (paiement par <span class="ph">CB, espèces, chèque</span>)</dd>
-      <dt>Durée</dt><dd>Environ <span class="ph">45 minutes</span> pour la première séance</dd>
-      <dt>Accès</dt><dd><span class="ph">Parking, accessibilité PMR</span></dd>
+      <dt>Adresse</dt><dd>21 Longue Ruelle, 59181 Steenwerck</dd>
+      <dt>Horaires</dt><dd><div>Lundi au Vendredi de 9h à 20h</div><div>Samedi de 9h à 18h30</div></dd>
+      <dt>Tarif</dt><dd>60 € la séance (paiement par CB, espèces, chèque)</dd>
+      <dt>Durée</dt><dd>Environ 45 minutes pour la première séance</dd>
+      <dt>Accès</dt><dd>Parking, accessibilité PMR</dd>
       <dt>Première visite</dt><dd>Venez avec vos éventuels examens récents (radios, comptes rendus) et votre carnet de santé pour les enfants.</dd>
     </dl>
   </section>
@@ -115,7 +114,7 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
     <p class="lead">Réservez en ligne à toute heure, ou appelez le cabinet.</p>
     <div class="btns">
       <a class="btn primary" href="https://www.doctolib.fr/osteopathe/steenwerck/hugo-derollez">Réserver sur Doctolib</a>
-      <a class="btn ghost" href="tel:+33786015797">Tél. <span class="ph">07 86 01 57 97</span></a>
+      <a class="btn ghost" href="tel:+33786015797">Tél. 07 86 01 57 97</a>
     </div>
   </section>
 </main>
@@ -123,11 +122,4 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
 <footer>
   <div class="wrap">
     <h2>Mentions légales</h2>
-    <p><span class="ph">Derollez Hugo</span>, ostéopathe D.O., exerçant à titre libéral. Adresse : <span class="ph">21 Longue Ruelle</span>, 59181 Steenwerck. SIRET : <span class="ph">98907287100019</span>. Numéro RPPS <span class="ph">N°10111101530</span>. Contact : <span class="ph">derollez.osteo@outlook.fr</span>.</p>
-    <p>Hébergeur du site : <span class="ph">GitHub</span>. Les informations recueillies lors de la prise de rendez-vous sont gérées par Doctolib ; vous pouvez exercer vos droits d’accès et de suppression en contactant le cabinet.</p>
-    <p>© 2026 Cabinet d’ostéopathie <span class="ph">Derollez Hugo</span></p>
-  </div>
-</footer>
-</body>
-</html>
-
+    <p>Derollez Hugo, ostéopathe D.O., exerçant à titre libéral. Adresse : 21 Longue Ruelle, 59181 Steenwerck. SIRET : 98907287100019. Numéro RPPS : 10111101530. Contact : derollez.osteo@outlook.fr.</p>
