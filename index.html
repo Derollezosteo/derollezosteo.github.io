@@ -64,6 +64,13 @@ footer h2{font-size:1rem;margin-bottom:8px;color:var(--text)}
 .timeline .where{color:var(--muted);font-size:.95rem}
 h3.sub{font-size:1.05rem;margin:0 0 10px}
 @media (max-width:520px){.timeline li{grid-template-columns:1fr}}
+.faq{display:grid;gap:10px}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 18px}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--muted)}
 </style>
 <script type="application/ld+json">
 {
@@ -94,6 +101,7 @@ h3.sub{font-size:1.05rem;margin:0 0 10px}
     <nav>
       <a href="#consultations">Consultations</a>
       <a href="#formation">Formation</a>
+      <a href="#faq">FAQ</a>
       <a href="#infos">Infos pratiques</a>
       <a href="#contact">Rendez-vous</a>
     </nav>
@@ -142,6 +150,36 @@ h3.sub{font-size:1.05rem;margin:0 0 10px}
         <div><div class="what">Urgences ostéopathiques : les douleurs aiguës du rachis</div><div class="where">Formation animée par Thierry Colot</div></div>
       </li>
     </ul>
+  </section>
+
+  <section id="faq">
+    <h2>Questions fréquentes</h2>
+    <div class="faq">
+      <details>
+        <summary>Faut-il une ordonnance ou l’avis d’un médecin ?</summary>
+        <p>Non, vous pouvez consulter directement, sans ordonnance. Si votre situation relève d’un avis médical, je vous orienterai vers votre médecin.</p>
+      </details>
+      <details>
+        <summary>Combien de séances faut-il prévoir ?</summary>
+        <p>Cela dépend de chaque situation. Je vous indique à la fin de la première séance si un suivi est utile et à quel rythme. Beaucoup de consultations se limitent à une ou quelques séances.</p>
+      </details>
+      <details>
+        <summary>La consultation est-elle remboursée ?</summary>
+        <p>Elle n’est pas remboursée par l’Assurance maladie, mais de nombreuses mutuelles prennent en charge une partie des séances. Je vous remets une facture après chaque consultation, à transmettre à votre mutuelle (renseignez-vous sur votre forfait).</p>
+      </details>
+      <details>
+        <summary>Puis-je consulter pendant ma grossesse ?</summary>
+        <p>Oui, avec des techniques adaptées à chaque trimestre et au post-partum. Je vous demande simplement de me signaler votre grossesse lors de la prise de rendez-vous.</p>
+      </details>
+      <details>
+        <summary>Comment se passe la première séance ?</summary>
+        <p>Elle commence par un échange sur votre motif de consultation et vos antécédents, puis un examen et, si c’est adapté, des techniques manuelles douces. Elle se termine par des conseils personnalisés. Elle dure environ 45 minutes.</p>
+      </details>
+      <details>
+        <summary>Peut-on ressentir quelque chose après la séance ?</summary>
+        <p>Une fatigue ou des courbatures passagères sont possibles dans les 24 à 48 heures. Si des symptômes inhabituels ou persistants apparaissent, contactez-moi ou votre médecin.</p>
+      </details>
+    </div>
   </section>
 
   <section id="infos">
